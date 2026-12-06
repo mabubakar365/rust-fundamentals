@@ -1,0 +1,30 @@
+# RUST compiled libraries
+*.exe
+main
+
+# RUST compiled object files
+*.o
+
+# RUST compiled package files
+*.crate
+
+# RUST compiled build artifacts
+/target
+
+# RUST compiled Cargo.lock file
+Cargo.lock
+
+# RUST compiled Visual Studio Code files
+.vscode/
+
+# RUST compiled temporary files
+*.tmp
+
+# RUST compiled log files
+*.log
+
+# RUST compiled cache files
+*.cache
+
+# RUST Debug symbols
+*.pdb
