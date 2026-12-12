@@ -11,9 +11,6 @@ main
 # RUST compiled build artifacts
 /target
 
-# RUST compiled Cargo.lock file
-Cargo.lock
-
 # RUST compiled Visual Studio Code files
 .vscode/
 
